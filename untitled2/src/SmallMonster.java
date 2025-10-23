@@ -21,14 +21,14 @@ public class SmallMonster extends Monster{
             int y = r.nextInt(10 * (difficultGame - 1), 10 * difficultGame);
 
             int trueAnswer = x * y;
-            System.out.println("Ты попался на малеьнкого монстра. Реши пример за 5 секунд⏰: " + x + " * " + y  + " = ?");
+            System.out.println("Ты попался на малеьнкого монстра. Реши пример за 20 секунд⏰: " + x + " * " + y  + " = ?");
             long start = System.currentTimeMillis();
             System.out.print("Ответ: ");
             Scanner sc = new Scanner(System.in);
             int  ans = sc.nextInt();
 
             long time = (System.currentTimeMillis() - start) / 1000;
-            if (time > 5) {
+            if (time > 20) {
                 System.out.println("⏰Время вышло! Проиграл!");
                 return false;
             }
@@ -44,5 +44,6 @@ public class SmallMonster extends Monster{
         }
 
     }
+
 
 
